@@ -30,7 +30,7 @@ void main() {
   print("Enter your Phone Number :");
   String phoneNumber = stdin.readLineSync()!;
 
-  Customer customer = Customer(carManagement, name, age, phoneNumber);
+  Customer customer = Customer(name, age, phoneNumber);
   print("Enter duration of rental in days :");
   int duration = int.tryParse(stdin.readLineSync() ?? '0') ?? 0;
 
